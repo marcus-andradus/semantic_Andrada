@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap');
+body{
+    font-family: 'Lexend';
+}
+header{
+    text-align: center;
+    background-color: #2e523e;
+    color: #c8e7ce;
+    height: 100px;
+    margin: auto;
+    padding: 20px;
+}
+nav{
+    text-align: center;
+    background-color: #c8e7ce;
+    color: #2e523e;
+    height: 25px;
+    padding: 10px;
+}
+section{
+    background-color: #c8e7ce;
+    color: #2e523e;
+    padding: 10px;
+    margin: 10px;
+    margin-right: right;
+    text-align: center;
+    border-radius: 10px;
+    width: 60%;
+    float: left;
+    height: 260px;
+}
+#heading{
+    background-color: #2e523e;
+    color: #c8e7ce;
+    padding: 10px;
+}
+aside{
+    background-color: #c8e7ce;
+    color: #2e523e;
+    padding: 10px;
+    padding-top: 50px;
+    margin: 10px;
+    margin-left: 5px;
+    text-align: center;
+    border-radius: 10px;
+    width: 33%;
+    float: left;
+    height: 220px;
+}
+footer{
+    clear: left;
+    background-color: #2e523e;
+    color: #c8e7ce;
+    padding: 10px;
+    text-align: center;
+}
